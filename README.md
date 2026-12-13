@@ -15,7 +15,7 @@ I study computer science at **COMSATS University Islamabad**. I’ve worked at *
 
 <picture>
   <source media="(max-width: 980px)" srcset="assets/ember/toolkit-mobile.svg">
-  <img src="assets/ember/toolkit.svg" width="100%" alt="Languages include JavaScript, TypeScript and Python. Frontend engineering includes React, Vue.js, Next.js, Tailwind CSS, Vuetify, Material UI and Redux. Backend engineering includes Node.js, Express.js and FastAPI. Databases include MongoDB and MySQL. AI and machine learning include machine learning (ML), deep learning (DL), Pandas, NumPy, computer vision (CV), retrieval-augmented generation (RAG), AI agents and intelligent automation. DevOps and infrastructure include Docker, CI/CD, Jenkins and Kubernetes.">
+  <img src="assets/ember/toolkit.svg" width="100%" alt="Languages include JavaScript, TypeScript and Python. Frontend engineering includes React, Vue.js, Next.js, Tailwind CSS, Vuetify, Material UI and Redux. Backend engineering includes Node.js, Express.js and FastAPI. Databases include MongoDB and MySQL. AI and machine learning include machine learning (ML), deep learning (DL), computer vision (CV), retrieval-augmented generation (RAG), AI agents and intelligent automation. DevOps and infrastructure include Docker, CI/CD, Jenkins and Kubernetes.">
 </picture>
 
 <h3><img src="assets/ember/mark.svg" width="22" alt="">&nbsp; How I work</h3>
